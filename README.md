@@ -2,7 +2,7 @@
 
 **Organized by CSI CMRIT**
 
-UNRAVEL is a hands-on, one-day workshop designed to introduce students to the fundamentals of data analysis using Python. The workshop focuses on understanding data, performing numerical and tabular operations, extracting meaningful insights, and communicating findings through visualizations.
+UNRAVEL is a hands-on, one-day workshop designed to introduce students to Python-based data analysis. It focuses on understanding data, performing numerical and tabular operations, extracting meaningful insights, and communicating findings through visualizations.
 
 The workshop follows a practical learning approach, combining concise explanations, live coding demonstrations, and hands-on exercises.
 
@@ -29,7 +29,7 @@ The workshop follows a practical learning approach, combining concise explanatio
 
 - Introduction to NumPy arrays.
 - Creating 1D and 2D arrays.
-- Understanding array attributes: `ndim`, `shape`, `size`, and `dtype`.
+- Array attributes: `ndim`, `shape`, `size`, and `dtype`.
 - Understanding array axes.
 - Array indexing and slicing.
 - Element-wise and scalar arithmetic operations.
@@ -37,21 +37,18 @@ The workshop follows a practical learning approach, combining concise explanatio
 
 ### 3. Pandas – Data Manipulation and Analysis
 
-Using an e-commerce dataset, students explore:
+Using an e-commerce dataset:
 
 - Introduction to Series and DataFrames.
 - Dataset exploration and inspection.
 - Selecting individual and multiple columns.
-- Numerical Series analysis.
-- Categorical Series analysis.
+- Numerical and categorical Series analysis.
 - Conditional filtering and Boolean masking.
 - Feature engineering and creating new columns.
 - GroupBy and Split-Apply-Combine.
 - Group-wise aggregation and sorting.
 
 ### 4. Data Visualization
-
-Learn how to select appropriate charts based on analytical questions and interpret the resulting visualizations.
 
 **Core visualizations:**
 1. Bar Chart
@@ -67,9 +64,7 @@ Learn how to select appropriate charts based on analytical questions and interpr
 9. Violin Plot
 10. Stacked Bar Chart
 
-Libraries used:
-- Matplotlib
-- Seaborn
+Libraries: Matplotlib and Seaborn.
 
 ## 🛠️ Technologies Used
 
@@ -85,43 +80,34 @@ Libraries used:
 ## 📂 Repository Structure
 
 ```text
-UNRAVEL/
+UNRAVEL-Data-Analysis-Workshop/
 │
 ├── README.md
 │
-├── NumPy/
-│   └── NumPy_Workshop.ipynb
+├── unravel-data-analysis.ipynb
 │
-├── Pandas/
-│   └── Pandas_Workshop.ipynb
-│
-└── Data_Visualization/
-    └── Data_Visualization_Workshop.ipynb
+└── unravel-data-visualization.ipynb
 ```
-
-*The structure above represents the suggested organization of the workshop materials.*
 
 ## 💻 Getting Started
 
-The workshop notebooks are designed to run using Kaggle Notebooks.
+The repository contains two Jupyter notebooks designed for practical learning.
 
-1. Open [Kaggle](https://www.kaggle.com/code).
-2. Create a new notebook or import the provided workshop notebook.
-3. Ensure the required libraries are available.
-4. Run the code cells sequentially.
-5. Attempt the exercises provided in each section.
-
-Most required libraries are available by default in Kaggle environments.
+1. Clone or download this repository.
+2. Open the notebooks using Jupyter Notebook, JupyterLab, or Kaggle.
+3. Run the code cells sequentially.
+4. Follow the demonstrations and attempt the exercises.
 
 ## 📝 Hands-on Exercises
 
-Each major section includes practical exercises designed to reinforce the concepts covered.
+The notebooks include practical exercises to reinforce the concepts covered.
 
 Students are encouraged to:
-- Execute the examples independently.
+
+- Execute examples independently.
 - Experiment by modifying the code.
-- Attempt the exercises without directly referring to the demonstrations.
-- Interpret the outputs rather than simply executing code.
+- Attempt exercises without directly referring to demonstrations.
+- Interpret outputs rather than simply executing code.
 
 ## 👥 Intended Audience
 
@@ -131,15 +117,13 @@ Students are encouraged to:
 
 **Prerequisites:** Basic familiarity with Python programming is recommended.
 
-## 🏛️ About the Workshop
+## 🏛️ Workshop Details
 
 **UNRAVEL – One Day Data Analysis Workshop**
 
-Organized by **Computer Society of India (CSI), CMRIT**
-
-📅 Date: 19 December 2026
-
-📍 Venue: CMRIT
+- **Organized by:** Computer Society of India (CSI), CMRIT
+- **Date:** 19 December 2026
+- **Venue:** CMRIT
 
 The workshop aims to provide students with practical exposure to the tools and techniques used in the early stages of a data science and machine learning workflow.
 
